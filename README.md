@@ -1,2 +1,2 @@
 # Apple-VaR-Test
-Compared the predicted number of breach for APPL to the fixed, monthly and 250 days rolling VaR and created three graphs showcasing it
+Backtested fixed, monthly and 250-day rolling 99% Gaussian VaR models on Apple (AAPL) stock by comparing actual with expected breaches, and visualized the results in three graphs.
